@@ -2,7 +2,8 @@ import { waitFor } from '@testing-library/dom';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import type { ContentScriptContext } from '#imports';
 import { follow } from '@/components/follow/index.ts';
-import { apiModule, type HNItemInfo, type HNUser } from '@/utils/api.ts';
+import type { HNItemInfo, HNUser } from '@/utils/api.ts';
+import { apiModule } from '@/utils/api.ts';
 import { getFollowedUsers, setFollowedUsers } from '@/utils/followed-users.ts';
 import {
 	clearCachedFollowingSection,

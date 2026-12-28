@@ -1,7 +1,7 @@
 import { browser } from '#imports';
+import type { KeyboardCommand } from '@/components/common/keyboard-commands.ts';
 import {
 	getKeyboardCommandConfig,
-	type KeyboardCommand,
 	loadKeyboardCommandConfig,
 	parseKeyboardCommandConfig,
 	saveKeyboardCommandConfig,

@@ -3,7 +3,8 @@ import {
 	HighlightUnreadCommentsService,
 	ojReadCommentsKey,
 } from '@/services/highlight-unread-comments-service.ts';
-import { createClientServices, type ServicesManager } from '@/services/manager.ts';
+import type { ServicesManager } from '@/services/manager.ts';
+import { createClientServices } from '@/services/manager.ts';
 import { getRequiredItem } from '@/test/required-item.ts';
 import { dom } from '@/utils/dom.ts';
 import lStorage from '@/utils/local-storage.ts';

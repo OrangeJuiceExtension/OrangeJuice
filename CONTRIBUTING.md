@@ -20,8 +20,8 @@ Conditions:
 - Unit tests must be comprehensive. AI can help write them, but tests still require human review.
 - Code must be clean, well-structured, and maintainable.
 - Documentation updates are required with meaningful changes:
-  - Update `README.md` when project behavior, setup, or usage changes.
-  - Update website/docs features when user-facing functionality changes.
+    - Update `README.md` when project behavior, setup, or usage changes.
+    - Update website/docs features when user-facing functionality changes.
 
 ## Issues, Discussions, and PR Flow
 

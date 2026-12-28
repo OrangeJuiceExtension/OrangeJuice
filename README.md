@@ -1,8 +1,18 @@
-<meta name="google-site-verification" content="hdHpuNQq_ujr4eHU5wdi7yjcxFPPmoLAg3CQuxAJP4E" />
+<meta name="google-site-verification" content="hdHpuNQq_ujr4eHU5wdi7yjcxFPPmoLAg3CQuxAJP4E">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/og-card-dark-1200x630.png?v=2026-10-02">
-  <source media="(prefers-color-scheme: light)" srcset="docs/assets/og-card-1200x630.png?v=2026-10-02">
-  <img src="docs/assets/og-card-1200x630.png?v=2026-10-02" alt="Orange Juice — Hacker News, a little sweeter." width="1200">
+	<source
+		media="(prefers-color-scheme: dark)"
+		srcset="docs/assets/og-card-dark-1200x630.png?v=2026-10-02"
+	>
+	<source
+		media="(prefers-color-scheme: light)"
+		srcset="docs/assets/og-card-1200x630.png?v=2026-10-02"
+	>
+	<img
+		src="docs/assets/og-card-1200x630.png?v=2026-10-02"
+		alt="Orange Juice — Hacker News, a little sweeter."
+		width="1200"
+	>
 </picture>
 
 # Orange Juice makes Hacker News sweeter
@@ -29,16 +39,16 @@ I’m also interested in the social side of the site. HN already works like a so
 
 This is not a complete list of features, but rather a selection that showcases the extension's capabilities and should be enticing enough to get you to want to install and try out this extension.
 
-| Feature | Light | Dark |
-| --- | --- | --- |
-| Inline Reply + Quote Selection | ![Inline reply light](docs/assets/inline-reply-light.png) | ![Inline reply dark](docs/assets/inline-reply-dark.png) |
-| Unread Comment Highlighting | ![Unread comments light](docs/assets/unread-light.png) | ![Unread comments dark](docs/assets/unread-dark.png) |
-| Hover User Details | ![User info hover light](docs/assets/user-info-hover-light.png) | ![User info hover dark](docs/assets/user-info-hover-dark.png) |
-| Following Feed | Follow people and open a dedicated activity page for recent comments and submissions. | Cached locally with per-user refresh, reorder, and collapse state. |
-| Hide Read Stories | ![Hide read stories light](docs/assets/hide-read-light.png) | ![Hide read stories dark](docs/assets/hide-read-dark.png) |
-| Keyboard Navigation | ![Keyboard navigation light](docs/assets/screenshot-help-light.png) | ![Keyboard navigation dark](docs/assets/screenshot-help-dark.png) |
-| Copy HN Link (`y`) | ![Copy HN link light](docs/assets/link-copied-light.png) | ![Copy HN link dark](docs/assets/link-copied-dark.png) |
-| Mermaid Diagram Rendering | [![Mermaid rendering light](docs/assets/mermaid-light.png)](docs/assets/mermaid-light.png) | [![Mermaid rendering dark](docs/assets/mermaid-dark.png)](docs/assets/mermaid-dark.png) |
+| Feature                        | Light                                                                                      | Dark                                                                                    |
+| ------------------------------ | ------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------- |
+| Inline Reply + Quote Selection | ![Inline reply light](docs/assets/inline-reply-light.png)                                  | ![Inline reply dark](docs/assets/inline-reply-dark.png)                                 |
+| Unread Comment Highlighting    | ![Unread comments light](docs/assets/unread-light.png)                                     | ![Unread comments dark](docs/assets/unread-dark.png)                                    |
+| Hover User Details             | ![User info hover light](docs/assets/user-info-hover-light.png)                            | ![User info hover dark](docs/assets/user-info-hover-dark.png)                           |
+| Following Feed                 | Follow people and open a dedicated activity page for recent comments and submissions.      | Cached locally with per-user refresh, reorder, and collapse state.                      |
+| Hide Read Stories              | ![Hide read stories light](docs/assets/hide-read-light.png)                                | ![Hide read stories dark](docs/assets/hide-read-dark.png)                               |
+| Keyboard Navigation            | ![Keyboard navigation light](docs/assets/screenshot-help-light.png)                        | ![Keyboard navigation dark](docs/assets/screenshot-help-dark.png)                       |
+| Copy HN Link (`y`)             | ![Copy HN link light](docs/assets/link-copied-light.png)                                   | ![Copy HN link dark](docs/assets/link-copied-dark.png)                                  |
+| Mermaid Diagram Rendering      | [![Mermaid rendering light](docs/assets/mermaid-light.png)](docs/assets/mermaid-light.png) | [![Mermaid rendering dark](docs/assets/mermaid-dark.png)](docs/assets/mermaid-dark.png) |
 
 Ideally, you shouldn’t really notice it at all. The features should feel subtle but natural: visible, useful, and aligned with what most users would expect the site to have supported in the first place. As we grow the feature set, it should always be with respect to the original design.
 
@@ -46,31 +56,39 @@ Ideally, you shouldn’t really notice it at all. The features should feel subtl
 <summary style="font-size: 1.6em; color: darkorange; font-style: italic">Click to expand detailed summaries</summary>
 
 ## Inline Reply
+
 Clicking a "reply" link now opens an inline reply form directly on the page, eliminating the need to navigate to a separate comment page. The form includes support for quoting selected text.
 
 ## Favorite Items
+
 Add a "favorite" button to comments and stories across various pages of HN, allowing you to save items for later reference. The button updates in place without redirecting you to a new page.
 
 ## Following Feed
+
 - **Follow users directly from HN**: Small follow buttons appear next to usernames so you can build a personal follow list without leaving the page.
 - **Dedicated `/following` page**: Open a combined feed of recent comments and submissions from the users you follow, rendered in the normal HN style.
 - **Comment context included**: Comment entries show the parent story title, quick links for reply/comments, and relative timestamps so you can decide what to open next faster.
 - **Local persistence and controls**: Followed-user order, expanded/collapsed sections, and recent fetched data are stored locally. Reorder the usernames by dragging, collapse noisy users by default, and refresh a single user when you want fresh data without reloading everything else.
 
 ## Hide read stories
+
 There is a checkbox displayed at the top of story pages that hides any stories you've already read. It uses the browser's history API to determine if a link has been visited before.
 
 ## Past Page Date Picker
+
 Navigate historical front pages with an interactive date picker on the `/front` page. Select any year since 2007, month, and day to view what was on the front page on that date. The picker defaults to yesterday and automatically prevents selecting future dates, dynamically adjusting available months and days based on today's date.
 
 ## Hidden page links
+
 There are a number of urls which are not exposed in the regular HN ux. Add a 'more links' dropdown to the navbar to show those links.
 
 ## Enchanced Submission UX
+
 - **Character Count for Story Submissions**: When submitting a new story, a character counter appears next to the title input field showing how many characters remain until you reach the 80-character limit.
 - **Fetch Title Button**: A "fetch title" button appears next to the URL input field on the story submission form. Click it to automatically retrieve and populate the title from the provided URL, saving time when submitting links.
 
 ## Enhanced User/Profile UX
+
 - **User Info on Hover**: Hover over a username in stories or comments to see a popup with user details including account creation date, karma, number of submissions, and their about section. The account dropdown trigger in the top navigation does not show a hover card. New users (less than 1 month old) are highlighted in green. The popup stays open when you move your mouse over it, making it easy to click links in the about section.
 - **HN markup compatibility**: Username hover cards recognize HN profile links even without the `hnuser` class, while retaining support for links in the Following feed.
 - **Mute users from hover cards**: The user hover popup now includes a mute toggle. Muted usernames are stored locally as an array in local storage, and their comments are styled like dead comments on thread pages so noisy users fade into the background without altering the underlying page data.
@@ -79,15 +97,19 @@ There are a number of urls which are not exposed in the regular HN ux. Add a 'mo
 - **Load top leaders karma**: On the /leaders page, show the karma for the top 10
 
 ## Keyboard Navigation
+
 Navigate stories and comments efficiently with keyboard shortcuts.
 
 Use `y` on an active story or comment to copy its Hacker News permalink to the clipboard, with a small confirmation toast that stays out of the layout.
 
 ## Dark Mode
+
 Adds a site-wide dark mode that preserves Hacker News visual structure while improving contrast and readability across stories, comments, templates, and help dialogs.
 
 ## Enhanced Comment UX
+
 Improves the comment reading experience with several visual enhancements:
+
 - **Highlight Unread Comments**: Tracks comments you've read and highlights new ones with an orange left border. When you revisit a thread within 3 days, new comments added since your last visit are clearly marked. The highlight becomes brighter on hover for easy identification.
 - **Custom indent width**: Comment indentation is adjusted to 40px width, making deeply nested threads easier to follow.
 - **Visual indent guides**: A subtle shadow appears on the left edge of indented comments, providing a visual guide to thread structure.
@@ -101,13 +123,11 @@ Improves the comment reading experience with several visual enhancements:
 - **Auto-resize textarea**: Automatically adjusts the height of comment textareas based on their content, ensuring that users can see their entire comment without scrolling.
 
 ### Mermaid notes
+
 Mermaid diagrams render automatically when wrapped in a `<mermaid>` block, with two leading spaces on every line inside the block. The spaces are represented by dots in the example below.
 
 ```html
-..<mermaid>
-    graph TD
-    A[Start] --> B[Finish]
-..</mermaid>
+..<mermaid> graph TD A[Start] --> B[Finish] ..</mermaid>
 ```
 </details>
 
@@ -147,20 +167,23 @@ Note: Temporary extensions in Firefox are removed when you restart the browser. 
    Follow the instructions at https://bun.sh
 
 2. **Clone the repository**
-   ```bash
-   git clone https://github.com/OrangeJuiceExtension/OrangeJuice.git
-   cd OrangeJuice
-   ```
+
+    ```bash
+    git clone https://github.com/OrangeJuiceExtension/OrangeJuice.git
+    cd OrangeJuice
+    ```
 
 3. **Install dependencies**
-   ```bash
-   bun install
-   ```
+
+    ```bash
+    bun install
+    ```
 
 4. **Run the extension in development mode**
-   ```bash
-   bun run dev
-   ```
+
+    ```bash
+    bun run dev
+    ```
 
 This starts WXT with automatic reload enabled and uses your existing Chrome window. It does not launch another browser process.
 
@@ -208,7 +231,6 @@ I'd love someone to take this on.
 Not much testing has been done while logged out. This isn't a focus for now since the real benefits come from being logged in, but it's something to keep in mind as the project matures.
 
 Make sure to run `bunx playwright install` before running tests.
-
 
 # Stars
 

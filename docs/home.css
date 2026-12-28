@@ -86,11 +86,6 @@ html.oj-dark-mode .oj-home-page {
 	text-underline-offset: 4px;
 }
 
-.oj-home-nav a:hover,
-.oj-home-footer a:hover {
-	text-decoration: underline;
-}
-
 .oj-home-nav .oj-docs-theme-toggle {
 	width: 36px;
 	height: 36px;
@@ -395,6 +390,11 @@ html.oj-dark-mode .oj-home-shot--dark {
 	color: var(--text);
 	text-decoration: underline;
 	text-underline-offset: 4px;
+}
+
+.oj-home-nav a:hover,
+.oj-home-footer a:hover {
+	text-decoration: underline;
 }
 
 .oj-home-footer {

@@ -4,10 +4,10 @@ import type { StoryData } from '@/components/story/story-data.ts';
 import { createClientServices } from '@/services/manager.ts';
 import type { ReadStoriesService, ReadStoryLookup } from '@/services/read-stories-service.ts';
 import lStorage from '@/utils/local-storage.ts';
+import type { ReadStoriesVisibilityPreference } from '@/utils/preferences.ts';
 import {
 	getReadStoriesVisibilityPreference,
 	getShowHiddenStoriesOptionPreference,
-	type ReadStoriesVisibilityPreference,
 } from '@/utils/preferences.ts';
 import { registerPreferencesUpdateHandler } from '@/utils/preferences-live.ts';
 

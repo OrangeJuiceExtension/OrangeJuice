@@ -65,6 +65,19 @@ html.oj-dark-mode {
 		color: var(--oj-visited) !important;
 	}
 
+	.oj-nav-dropdown a {
+		color: var(--oj-link) !important;
+	}
+
+	.oj-hn-footer {
+		color: #b5b2ac;
+
+		a,
+		.yclinks a {
+			color: var(--oj-visited);
+		}
+	}
+
 	.oj-hn-nav a:link,
 	.oj-hn-nav a:visited {
 		color: inherit !important;
@@ -160,18 +173,8 @@ html.oj-topbar-readable {
 	}
 }
 
-html.oj-dark-mode .oj-nav-dropdown a,
 html.oj-dark-mode .oj-nav-dropdown a:visited {
-	color: #fff2d4 !important;
-}
-
-html.oj-dark-mode .oj-hn-footer {
-	color: #b5b2ac;
-
-	a,
-	.yclinks a {
-		color: #ac9d84;
-	}
+	color: var(--oj-link) !important;
 }
 
 html.oj-dark-mode.oj-info-page {

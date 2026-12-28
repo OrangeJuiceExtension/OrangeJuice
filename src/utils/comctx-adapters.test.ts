@@ -1,6 +1,7 @@
 import type { Message, OnMessage } from 'comctx';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import { type Browser, browser } from '#imports';
+import type { Browser } from '#imports';
+import { browser } from '#imports';
 import type { MessageMeta } from '@/utils/comctx-adapters.ts';
 import { InjectAdapter } from '@/utils/inject-adapter.ts';
 import { ProvideAdapter } from '@/utils/provide-adapter.ts';

@@ -1,10 +1,8 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import { type Browser, browser } from '#imports';
-import {
-	ReadStoriesService,
-	type ReadStoryLookup,
-	type ReadStoryVisit,
-} from '@/services/read-stories-service.ts';
+import type { Browser } from '#imports';
+import { browser } from '#imports';
+import type { ReadStoryLookup, ReadStoryVisit } from '@/services/read-stories-service.ts';
+import { ReadStoriesService } from '@/services/read-stories-service.ts';
 
 const createVisit = (overrides: Partial<Browser.history.VisitItem>): Browser.history.VisitItem => ({
 	id: 'history-id',

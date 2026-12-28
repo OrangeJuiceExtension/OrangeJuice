@@ -1,26 +1,27 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { afterEach, assert, beforeEach, describe, expect, it, vi } from 'vitest';
-import { browser, type ContentScriptContext } from '#imports';
+import type { ContentScriptContext } from '#imports';
+import { browser } from '#imports';
 import { createClientServices } from '@/services/manager.ts';
 import { ReadStoriesService } from '@/services/read-stories-service.ts';
 import { stripFixtureElements } from '@/test/fixture-html.ts';
 import { getRequiredItem } from '@/test/required-item.ts';
 import lStorage from '@/utils/local-storage.ts';
+import type { ReadStoriesVisibilityPreference } from '@/utils/preferences.ts';
 import {
 	getReadStoriesVisibilityPreference,
 	getShowHiddenStoriesOptionPreference,
 	READ_STORIES_VISIBILITY,
-	type ReadStoriesVisibilityPreference,
 } from '@/utils/preferences.ts';
 import { registerPreferencesUpdateHandler } from '@/utils/preferences-live.ts';
+import type { StorageState } from './hide-read-stories.ts';
 import {
 	applyReadStoriesVisibility,
 	createCheckbox,
 	hideReadStories,
 	hideReadStoriesOnce,
 	hideStories,
-	type StorageState,
 	setupCheckbox,
 	showStories,
 } from './hide-read-stories.ts';

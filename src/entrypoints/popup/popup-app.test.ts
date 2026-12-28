@@ -1,5 +1,6 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import { type Browser, browser } from '#imports';
+import type { Browser } from '#imports';
+import { browser } from '#imports';
 import type { DarkModePreference } from '@/utils/dark-mode.ts';
 import { getDarkModePreference } from '@/utils/dark-mode.ts';
 import {

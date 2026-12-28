@@ -1,4 +1,5 @@
-import { browser, type ContentScriptContext } from '#imports';
+import type { ContentScriptContext } from '#imports';
+import { browser } from '#imports';
 import { hideBody, showBody } from '@/components/common/hide-body.ts';
 import { wrapBodyWithHnTemplate } from '@/components/common/hn-template.tsx';
 import { createModal } from '@/components/common/modal.ts';
@@ -6,7 +7,8 @@ import { darkModeToggle } from '@/components/navbar/dark-mode-toggle.ts';
 import { moreLinksDropdown } from '@/components/navbar/more-links-dropdown.ts';
 import { profileLinksDropdown } from '@/components/user/profile-links-dropdown.ts';
 import { showUserInfoOnHover } from '@/components/user/show-user-info-hover.ts';
-import { apiModule, type HNItemInfo, type HNUser } from '@/utils/api.ts';
+import type { HNItemInfo, HNUser } from '@/utils/api.ts';
+import { apiModule } from '@/utils/api.ts';
 import { dom } from '@/utils/dom.ts';
 import { getFollowedUsers, setFollowedUsers, toggleFollowedUser } from '@/utils/followed-users.ts';
 import {

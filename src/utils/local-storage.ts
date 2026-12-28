@@ -1,4 +1,5 @@
-import { type GetItemOptions, storage } from '@wxt-dev/storage';
+import type { GetItemOptions } from '@wxt-dev/storage';
+import { storage } from '@wxt-dev/storage';
 
 export type StorageWatchCallback<T> = (newValue: T | null, oldValue: T | null) => void;
 

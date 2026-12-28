@@ -1,4 +1,5 @@
-import { ActivityId, type ActivityType } from '@/utils/activity-trail.ts';
+import type { ActivityType } from '@/utils/activity-trail.ts';
+import { ActivityId } from '@/utils/activity-trail.ts';
 import { getRelativeLuminance } from '@/utils/color-luminance.ts';
 import lStorage from '@/utils/local-storage.ts';
 import { paths } from '@/utils/paths';

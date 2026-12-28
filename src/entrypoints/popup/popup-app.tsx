@@ -1,5 +1,7 @@
 import { browser } from '#imports';
-import { type DarkModePreference, getDarkModePreference } from '@/utils/dark-mode.ts';
+import type { DarkModePreference } from '@/utils/dark-mode.ts';
+import { getDarkModePreference } from '@/utils/dark-mode.ts';
+import type { ReadStoriesVisibilityPreference } from '@/utils/preferences.ts';
 import {
 	ENABLE_FOCUS_BOX_STORAGE_KEY,
 	getEnableFocusBoxPreference,
@@ -9,7 +11,6 @@ import {
 	OPEN_STORY_NEW_TAB_STORAGE_KEY,
 	READ_STORIES_VISIBILITY,
 	READ_STORIES_VISIBILITY_STORAGE_KEY,
-	type ReadStoriesVisibilityPreference,
 	SHOW_HIDDEN_STORIES_OPTION_STORAGE_KEY,
 	setEnableFocusBoxPreference,
 	setOpenStoryNewTabPreference,

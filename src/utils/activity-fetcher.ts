@@ -1,10 +1,5 @@
-import {
-	type ActivityDetail,
-	ActivityId,
-	type ActivityTrail,
-	type ActivityType,
-	newActivityTrail,
-} from '@/utils/activity-trail.ts';
+import type { ActivityDetail, ActivityTrail, ActivityType } from '@/utils/activity-trail.ts';
+import { ActivityId, newActivityTrail } from '@/utils/activity-trail.ts';
 import { withBackoff } from '@/utils/backoff.ts';
 import { DAYS_30 } from '@/utils/constants.ts';
 import { dom } from '@/utils/dom.ts';
