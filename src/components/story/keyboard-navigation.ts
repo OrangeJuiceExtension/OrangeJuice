@@ -5,12 +5,8 @@ import {
 } from '@/components/common/keyboard-commands.ts';
 import type { KeyboardNavState } from '@/components/common/keyboard-navigation.ts';
 import { KeyboardHandlers } from '@/components/story/keyboard-handlers.ts';
-import {
-	focusClass1,
-	focusClass2,
-	focusClass3,
-	type StoryData,
-} from '@/components/story/story-data.ts';
+import type { StoryData } from '@/components/story/story-data.ts';
+import { focusClass1, focusClass2, focusClass3 } from '@/components/story/story-data.ts';
 import { USER_INFO_HOVER_CLASS } from '@/components/user/show-user-info-hover.ts';
 import { dom } from '@/utils/dom.ts';
 import { getEnableFocusBoxPreference } from '@/utils/preferences.ts';

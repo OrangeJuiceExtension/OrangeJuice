@@ -85,10 +85,6 @@ main a {
 	text-decoration: none;
 }
 
-main a:hover {
-	text-decoration: underline;
-}
-
 .friendly-note {
 	padding: 1rem;
 	margin: 2rem 0;
@@ -144,12 +140,6 @@ main a:hover {
 	fill: currentColor;
 }
 
-.oj-docs-nav__link:hover,
-.oj-docs-nav__link.is-active,
-.oj-docs-theme-toggle:hover {
-	color: var(--primary);
-}
-
 .oj-docs-theme-toggle {
 	display: inline-flex;
 	align-items: center;
@@ -163,6 +153,12 @@ main a:hover {
 	background: var(--bg-alt);
 	border: 1px solid var(--border);
 	border-radius: 50%;
+}
+
+.oj-docs-nav__link:hover,
+.oj-docs-nav__link.is-active,
+.oj-docs-theme-toggle:hover {
+	color: var(--primary);
 }
 
 .oj-docs-theme-toggle .oj-dark-mode-icon {
@@ -433,6 +429,10 @@ footer {
 	color: var(--text-light);
 	text-decoration: none;
 	transition: color 0.2s ease;
+}
+
+main a:hover {
+	text-decoration: underline;
 }
 
 .footer-links a:hover {

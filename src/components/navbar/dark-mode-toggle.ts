@@ -1,9 +1,6 @@
 import type { ContentScriptContext } from '#imports';
-import {
-	type DarkModePreference,
-	getDarkModePreference,
-	toggleDarkModePreference,
-} from '@/utils/dark-mode.ts';
+import type { DarkModePreference } from '@/utils/dark-mode.ts';
+import { getDarkModePreference, toggleDarkModePreference } from '@/utils/dark-mode.ts';
 
 const COMPONENT_NAME = 'oj-dark-mode-toggle';
 

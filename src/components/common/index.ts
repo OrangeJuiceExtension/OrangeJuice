@@ -1,8 +1,6 @@
 import type { ContentScriptContext } from '#imports';
-import {
-	type KeyboardNavState,
-	keyboardNavigation,
-} from '@/components/common/keyboard-navigation.ts';
+import type { KeyboardNavState } from '@/components/common/keyboard-navigation.ts';
+import { keyboardNavigation } from '@/components/common/keyboard-navigation.ts';
 import { openInNewTab } from '@/components/common/open-in-new-tab.ts';
 import { resizeTextarea } from '@/components/common/resize-textarea.ts';
 import { paths } from '@/utils/paths.ts';

@@ -1,8 +1,10 @@
 import type { Properties, Root, RootContent } from 'hast';
 import { fromHtml } from 'hast-util-from-html';
-import { defaultSchema, type Schema, sanitize } from 'hast-util-sanitize';
+import type { Schema } from 'hast-util-sanitize';
+import { defaultSchema, sanitize } from 'hast-util-sanitize';
 import { find } from 'linkifyjs';
-import { find as findProperty, html as htmlPropertyInfo, type Info } from 'property-information';
+import type { Info } from 'property-information';
+import { find as findProperty, html as htmlPropertyInfo } from 'property-information';
 
 const LINKIFY_SKIP_TAGS = new Set(['A', 'CODE', 'PRE', 'SCRIPT', 'STYLE', 'TEXTAREA']);
 const SANITIZE_SCHEMA: Schema = {

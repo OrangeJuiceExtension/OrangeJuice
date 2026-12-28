@@ -5,6 +5,7 @@ apply: always
 Agents must follow:
 
 ### General
+
 - Keep max allowed context/cache window.
 - Be friendly but cold. No praise or filler.
 - Minimize token usage. Don’t over-explain.
@@ -26,6 +27,7 @@ Agents must follow:
 - Do not leave unrelated modified files uncommitted after an explicit add/commit request unless the user asked to preserve them separately.
 
 ### Environment
+
 - Reference DOM: https://news.hackernews.com
 - Package manager: bun (never anything else)
 - Tests: `bun run test` (not any other service test, like pnpm or node).
@@ -33,6 +35,7 @@ Agents must follow:
 - If you change `docs/docs-theme.css` or any docs page that references it (`docs/index.html`, `docs/privacy.html`, `docs/terms.html`), always bump the `docs-theme.css?v=...` cache-buster in those pages so the deployed site picks up the new stylesheet.
 
 ### Code style
+
 - Prefer for...of over forEach.
 - Prefer block statements: if (!stored) { return []; }
 - Use optional chaining (`?.`) and nullish coalescing (`??`) for safer property access
@@ -72,6 +75,7 @@ Agents must follow:
 For [frontend design tasks](https://developers.openai.com/blog/designing-delightful-frontends-with-gpt-5-4), avoid generic, overbuilt layouts.
 
 **Hard rules**
+
 - **One composition:** The first viewport should read as a single composition, not a dashboard unless it actually is one.
 - **Brand first:** On branded pages, make the brand or product name hero-level. It should not be reduced to nav text or an eyebrow, and no headline should overpower it.
 - **Brand test:** If removing the nav makes the first viewport feel like another brand, branding is too weak.
@@ -91,6 +95,7 @@ For [frontend design tasks](https://developers.openai.com/blog/designing-delight
 **Exception:** When working within an existing design system, preserve established patterns and structure.
 
 ### React
+
 - Use function components over class components
 - Call hooks at the top level only, never conditionally
 - Specify all dependencies in hook dependency arrays correctly
@@ -106,8 +111,8 @@ For [frontend design tasks](https://developers.openai.com/blog/designing-delight
     - Use semantic elements (`<button>`, `<nav>`, etc.) instead of divs with roles
     - Add recommended attributes, like type="button" and width/height to img
 
-
 ### Tests
+
 - Wrap in top-level describe().
 - Use Go-style table-driven tests.
 - Be thorough and check for edge cases.
@@ -138,11 +143,13 @@ For [frontend design tasks](https://developers.openai.com/blog/designing-delight
 - Group related code together and separate concerns
 
 ### Error Handling & Debugging
+
 - Throw `Error` objects with descriptive messages, not strings or other values
 - Use `try-catch` blocks meaningfully - don't catch errors just to rethrow them
 - Prefer early returns over nested conditionals for error cases
 
 ### Reviews
+
 - Call out inconsistent or nonsensical patterns briefly.
 - Suggest fixes for obvious bugs, even outside the immediate area.
 

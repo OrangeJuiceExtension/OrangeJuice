@@ -1,6 +1,8 @@
 import type { Adapter, Message, OnMessage, SendMessage } from 'comctx';
-import { type Browser, browser } from '#imports';
-import { type MessageMeta, TAB_ID_NONE } from '@/utils/comctx-adapters.ts';
+import type { Browser } from '#imports';
+import { browser } from '#imports';
+import type { MessageMeta } from '@/utils/comctx-adapters.ts';
+import { TAB_ID_NONE } from '@/utils/comctx-adapters.ts';
 
 export class ProvideAdapter implements Adapter<MessageMeta> {
 	// biome-ignore lint/style/useThisInClassMethods: comctx requires an instance SendMessage callback.

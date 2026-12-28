@@ -1,10 +1,10 @@
 import { describe, expect, it, vi } from 'vitest';
+import type { WelcomeInstallApi } from '@/entrypoints/background/welcome-on-install.ts';
 import {
 	createWelcomeInstallApi,
 	getInstallReason,
 	openWelcomePage,
 	registerWelcomePageOnInstall,
-	type WelcomeInstallApi,
 } from '@/entrypoints/background/welcome-on-install.ts';
 
 const createInstallApi = (): WelcomeInstallApi => ({

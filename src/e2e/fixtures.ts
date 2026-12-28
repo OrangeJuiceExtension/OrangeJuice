@@ -1,5 +1,6 @@
 import path from 'node:path';
-import { type BrowserContext, test as base, chromium } from '@playwright/test';
+import type { BrowserContext } from '@playwright/test';
+import { test as base, chromium } from '@playwright/test';
 
 const pathToExtension = path.resolve('.output/chrome-mv3');
 

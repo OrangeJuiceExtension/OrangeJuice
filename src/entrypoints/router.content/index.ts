@@ -1,4 +1,5 @@
-import { browser, type ContentScriptContext, defineContentScript } from '#imports';
+import type { ContentScriptContext } from '#imports';
+import { browser, defineContentScript } from '#imports';
 import { activities } from '@/components/activities/index.ts';
 import { comments } from '@/components/comment/index.ts';
 import { follow } from '@/components/follow/index.ts';

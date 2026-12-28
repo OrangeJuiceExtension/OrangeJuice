@@ -1,4 +1,5 @@
-import { ActivityId, type ActivityTrail } from '@/utils/activity-trail.ts';
+import type { ActivityTrail } from '@/utils/activity-trail.ts';
+import { ActivityId } from '@/utils/activity-trail.ts';
 import { DAYS_30 } from '@/utils/constants.ts';
 import { dom } from '@/utils/dom.ts';
 

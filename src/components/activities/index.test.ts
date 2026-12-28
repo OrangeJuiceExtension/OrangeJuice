@@ -3,7 +3,8 @@ import type { ContentScriptContext } from '#imports';
 import { activities } from '@/components/activities/index.ts';
 import { initActivityButtons } from '@/components/common/activity-buttons.ts';
 import { getRequiredItem } from '@/test/required-item.ts';
-import { type ActivityTrail, newActivityTrail } from '@/utils/activity-trail';
+import type { ActivityTrail } from '@/utils/activity-trail';
+import { newActivityTrail } from '@/utils/activity-trail';
 
 vi.mock('@/components/common/activity-buttons', () => ({
 	initActivityButtons: vi.fn(() => Promise.resolve(() => {})),

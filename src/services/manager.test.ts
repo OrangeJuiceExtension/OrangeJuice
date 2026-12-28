@@ -1,5 +1,6 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import { createClientServices, type ServicesManager } from './manager.ts';
+import type { ServicesManager } from './manager.ts';
+import { createClientServices } from './manager.ts';
 
 vi.mock('beautiful-mermaid', () => {
 	throw new Error('Content clients must not load the diagram renderer');

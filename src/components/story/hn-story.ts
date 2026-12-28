@@ -3,10 +3,8 @@ import { resolveHnUrl } from '@/components/common/copy-feedback.ts';
 import { STORY_HIDDEN } from '@/components/story/hide-read-stories.ts';
 import { focusClass1, focusClass2, focusClass3 } from '@/components/story/story-data.ts';
 import { paths } from '@/utils/paths.ts';
-import {
-	READ_STORIES_VISIBILITY,
-	type ReadStoriesVisibilityPreference,
-} from '@/utils/preferences.ts';
+import type { ReadStoriesVisibilityPreference } from '@/utils/preferences.ts';
+import { READ_STORIES_VISIBILITY } from '@/utils/preferences.ts';
 
 const POINTS_REGEX = /^(?<points>\d+)\s+points?$/u;
 const COMMENTS_REGEX = /^(?<comments>\d+)\s+comments?$/u;

@@ -1,9 +1,6 @@
 import { hideBody, showBody } from '@/components/common/hide-body.ts';
-import {
-	arrangeSpectrum,
-	SPECTRUM_COLUMNS,
-	type SpectrumColor,
-} from '@/components/user/topcolors-spectrum.ts';
+import type { SpectrumColor } from '@/components/user/topcolors-spectrum.ts';
+import { arrangeSpectrum, SPECTRUM_COLUMNS } from '@/components/user/topcolors-spectrum.ts';
 import { dom } from '@/utils/dom.ts';
 import { previewTopbarColor } from '@/utils/topbar-color.ts';
 import './topcolors-template.css';

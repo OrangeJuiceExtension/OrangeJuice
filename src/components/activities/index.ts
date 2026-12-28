@@ -1,9 +1,8 @@
 import type { ContentScriptContext } from '#imports';
-import {
-	type ActivityButtonConfig,
-	initActivityButtons,
-} from '@/components/common/activity-buttons.ts';
-import { type ActivityTrail, newActivityTrail } from '@/utils/activity-trail.ts';
+import type { ActivityButtonConfig } from '@/components/common/activity-buttons.ts';
+import { initActivityButtons } from '@/components/common/activity-buttons.ts';
+import type { ActivityTrail } from '@/utils/activity-trail.ts';
+import { newActivityTrail } from '@/utils/activity-trail.ts';
 import { paths } from '@/utils/paths.ts';
 import type { ComponentFeature } from '@/utils/types.ts';
 

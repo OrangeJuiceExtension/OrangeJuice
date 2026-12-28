@@ -1,4 +1,5 @@
-import { type Browser, browser } from '#imports';
+import type { Browser } from '#imports';
+import { browser } from '#imports';
 
 export class BrowserTabService {
 	// biome-ignore lint/style/useThisInClassMethods: comctx exposes this operation through the service instance.

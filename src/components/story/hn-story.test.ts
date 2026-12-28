@@ -49,12 +49,13 @@ const createStoryRows = (
 		subline.appendChild(author);
 	}
 
+	const commentsHref = options?.commentsHref ?? 'item?id=123';
 	if (options?.postedDate) {
 		const age = doc.createElement('span');
 		age.classList.add('age');
 		age.setAttribute('title', options.postedDate);
 		const ageLink = doc.createElement('a');
-		ageLink.href = options?.commentsHref ?? 'item?id=123';
+		ageLink.href = commentsHref;
 		ageLink.textContent = '1 hour ago';
 		age.appendChild(ageLink);
 		subline.appendChild(age);
@@ -63,7 +64,7 @@ const createStoryRows = (
 	if (options?.commentsText) {
 		const commentsLink = doc.createElement('a');
 		commentsLink.textContent = options.commentsText;
-		commentsLink.setAttribute('href', options?.commentsHref ?? 'item?id=123');
+		commentsLink.setAttribute('href', commentsHref);
 		subline.appendChild(commentsLink);
 	}
 
